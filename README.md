@@ -2,7 +2,7 @@
 
 Custom Slack emojis collected by Peter Assi Geijer: ones he made, plus selected favorites.
 
-87 emojis. Original image formats and GIF animations are preserved.
+86 emojis. Original image formats and GIF animations are preserved.
 
 ## Emoji gallery
 
@@ -55,7 +55,6 @@ Custom Slack emojis collected by Peter Assi Geijer: ones he made, plus selected 
 | <img src="emojis/latex.png" alt=":latex:" width="64" /> | `:latex:` |
 | <img src="emojis/leet.jpg" alt=":leet:" width="64" /> | `:leet:` |
 | <img src="emojis/let-it-rip.gif" alt=":let-it-rip:" width="64" /> | `:let-it-rip:` |
-| <img src="emojis/lina-this-is-fine.png" alt=":lina-this-is-fine:" width="64" /> | `:lina-this-is-fine:` |
 | <img src="emojis/lolwut.png" alt=":lolwut:" width="64" /> | `:lolwut:` |
 | <img src="emojis/love_eyes.gif" alt=":love_eyes:" width="64" /> | `:love_eyes:` |
 | <img src="emojis/manana.png" alt=":manana:" width="64" /> | `:manana:` |
