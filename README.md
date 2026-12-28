@@ -1,8 +1,8 @@
 # mojis
 
-Custom Slack emojis from the Mentimeter workspace: 82 added by Peter Assi Geijer, plus selected favorites.
+Custom Slack emojis collected by Peter Assi Geijer: ones he made, plus selected favorites.
 
-91 emojis imported on 6 November 2026. Original image formats and GIF animations are preserved.
+87 emojis. Original image formats and GIF animations are preserved.
 
 ## Emoji gallery
 
@@ -56,14 +56,10 @@ Custom Slack emojis from the Mentimeter workspace: 82 added by Peter Assi Geijer
 | <img src="emojis/leet.jpg" alt=":leet:" width="64" /> | `:leet:` |
 | <img src="emojis/let-it-rip.gif" alt=":let-it-rip:" width="64" /> | `:let-it-rip:` |
 | <img src="emojis/lina-this-is-fine.png" alt=":lina-this-is-fine:" width="64" /> | `:lina-this-is-fine:` |
-| <img src="emojis/live-creation-team.png" alt=":live-creation-team:" width="64" /> | `:live-creation-team:` |
 | <img src="emojis/lolwut.png" alt=":lolwut:" width="64" /> | `:lolwut:` |
 | <img src="emojis/love_eyes.gif" alt=":love_eyes:" width="64" /> | `:love_eyes:` |
 | <img src="emojis/manana.png" alt=":manana:" width="64" /> | `:manana:` |
 | <img src="emojis/meatballs.png" alt=":meatballs:" width="64" /> | `:meatballs:` |
-| <img src="emojis/menti-live.png" alt=":menti-live:" width="64" /> | `:menti-live:` |
-| <img src="emojis/menti-pulse-intensifies.gif" alt=":menti-pulse-intensifies:" width="64" /> | `:menti-pulse-intensifies:` |
-| <img src="emojis/menti-pulse-pulsating.gif" alt=":menti-pulse-pulsating:" width="64" /> | `:menti-pulse-pulsating:` |
 | <img src="emojis/mild-panic-cowboy.png" alt=":mild-panic-cowboy:" width="64" /> | `:mild-panic-cowboy:` |
 | <img src="emojis/mine_seagull.png" alt=":mine_seagull:" width="64" /> | `:mine_seagull:` |
 | <img src="emojis/monkey-look-away.png" alt=":monkey-look-away:" width="64" /> | `:monkey-look-away:` |
